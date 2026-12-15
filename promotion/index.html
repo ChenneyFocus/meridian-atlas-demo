@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#05141a">
+  <meta name="description" content="经络寻境，以可转动的三维人体、动态经络与穴位练习，连接课堂演示与移动复习。">
+  <title>经络寻境 · 三维中医学习体验</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="presentation.css">
+  <script defer src="presentation.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-6-6 6 6-6 6"/></symbol>
+    <symbol id="printer" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6Zm10.5-3h1.6"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M7 10h6m-3-3v6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="laptop" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="1.5"/><path d="M1 20h22"/></symbol>
+    <symbol id="layers" viewBox="0 0 24 24"><path d="M2 7l10-5 10 5-10 5L2 7Zm0 5 10 5 10-5M2 17l10 5 10-5"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 19h2"/></symbol>
+  </defs>
+</svg>
+<div class="screen" id="top">
+  <header class="wrap">
+    <a class="signature" href="#top" aria-label="经络寻境，返回首页">
+      <img src="assets/mark.svg" width="46" height="46" alt="">
+      <span>经络寻境<small>MERIDIAN ATLAS</small></span>
+    </a>
+    <nav aria-label="页内导航">
+      <a href="#gallery">双端实景</a>
+      <a href="#study">研习路径</a>
+      <a href="#trial">答题体验</a>
+      <a href="#evidence">标准与研究</a>
+    </nav>
+    <button type="button" class="print" data-print><svg class="icon"><use href="#printer"/></svg>打印介绍页</button>
+    <p class="poster-label">三维中医学习体验</p>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="silk" aria-hidden="true"></div>
+      <div class="wrap hero-wrap">
+        <div class="pitch">
+          <p class="kicker">三维中医学习体验</p>
+          <h1 id="hero-title">循经而行<span>，</span><br>立体识穴<span>。</span></h1>
+          <p class="summary">转动三维人体，跟随十二正经与任督二脉的走向。<br>查阅 362 个经穴条目，逐穴对照国家标准。</p>
+          <p class="poster-intro">在三维人体上追踪十二正经与任督二脉，<br>查阅 362 个经穴条目，逐穴对照国标。</p>
+          <div class="links">
+            <a class="cta" href="../index.html">进入三维图谱</a>
+            <a class="sub-link" href="../index.html?play=all">连播十四经</a>
+          </div>
+        </div>
+        <div class="medallion" aria-hidden="true">
+          <div class="portrait"><img src="assets/figure.png" alt="" fetchpriority="high"></div>
+          <svg class="orbit" viewBox="-300 -300 600 600" fill="none">
+            <circle r="280" stroke="#78dacd" stroke-opacity=".26" stroke-dasharray="1 7.796" stroke-width="7"/>
+            <circle r="269" stroke="#72daca" stroke-opacity=".28" stroke-width=".8"/>
+            <circle r="251" stroke="#ffdb9a" stroke-opacity=".6" stroke-dasharray="197 280 85 342 203 125 272 78" stroke-width=".8"/>
+            <circle r="247" stroke="#ffdb9a" stroke-opacity=".2" stroke-width=".8"/>
+            <g class="stars" stroke-width=".85" stroke="#f3d69b">
+              <g transform="rotate(38)"><path d="M0-297v48M-15-269h30"/><circle cy="-269" r="4" fill="#f8da9c"/></g>
+              <g transform="rotate(122)"><circle cy="-251" r="3" fill="#f8da9c"/><circle cy="-251" r="9"/></g>
+              <g transform="rotate(-108)"><circle cy="-269" r="3" fill="#f8da9c"/><circle cy="-269" r="7"/></g>
+              <g transform="rotate(-56)"><circle cy="-251" r="2.3" fill="#f8da9c"/></g>
+              <g transform="rotate(201)"><circle cy="-269" r="2.3" fill="#f8da9c"/></g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <div class="poster-foot wrap">
+      <div>
+        <h2>课堂演示</h2>
+        <p>分层观察皮肤、肌群与骨骼。</p>
+      </div>
+      <div>
+        <h2>掌上复习</h2>
+        <p>研习四诊，挑战穴位闯关。</p>
+      </div>
+      <p>经穴条目依据 GB/T 12346—2021，含印堂。<br>三维示意仅供教学，不可用于临床定位或施术。</p>
+    </div>
+    <section id="gallery" aria-labelledby="gallery-title">
+      <div class="wrap device-strip">
+        <div class="device-copy">
+          <p class="kicker">双端实景</p>
+          <h2 id="gallery-title">讲台上演示，<br>掌心里复习。</h2>
+          <div class="switches" role="group" aria-label="选择实机截图">
+            <button type="button" data-device="desktop" aria-pressed="true"><svg class="icon"><use href="#laptop"/></svg>电脑端</button>
+            <button type="button" data-device="anatomy" aria-pressed="false"><svg class="icon"><use href="#layers"/></svg>解剖层</button>
+            <button type="button" data-device="mobile" aria-pressed="false"><svg class="icon"><use href="#phone"/></svg>手机端</button>
+          </div>
+          <p class="device-text" aria-live="polite">讲师旋转、缩放人体，让学员跟随流光观察一条经脉，再切换姿势，从另一个角度看同一个穴位。</p>
+        </div>
+        <figure id="device-stage">
+          <button type="button" class="preview wide" data-enlarge="desktop" aria-label="放大电脑端实机截图">
+            <img src="assets/desktop.png" alt="电脑端三维经络图谱实机截图">
+            <span><svg class="icon"><use href="#zoom"/></svg></span>
+          </button>
+          <button type="button" class="preview wide" data-enlarge="anatomy" aria-label="放大肌群层实机截图" hidden>
+            <img src="assets/anatomy.png" alt="电脑端肌群层的解剖参考图，穴位标记对应体表">
+            <span><svg class="icon"><use href="#zoom"/></svg></span>
+          </button>
+          <button type="button" class="preview slim" data-enlarge="mobile" aria-label="放大手机端实机截图" hidden>
+            <img src="assets/mobile.png" alt="手机端三维经络图谱实机截图">
+            <span><svg class="icon"><use href="#zoom"/></svg></span>
+          </button>
+          <figcaption>点击画面查看大图　·　<a href="#credits">解剖素材与许可</a></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="study" aria-labelledby="study-title">
+      <div class="wrap study-wrap">
+        <div class="principle">
+          <p class="kicker">研习路径</p>
+          <h2 id="study-title">从一条经脉，<br>开始一堂课。</h2>
+          <ol>
+            <li><h3>跟随流光，观察经脉走向</h3><p>在足阳明胃经上找出足三里，记住它的编号。换到手厥阴心包经，试着找一找内关。</p></li>
+            <li><h3>屈肘，观察不同层级的参照</h3><p>分别调节皮肤、肌群和骨骼的透明度。切换直立、展臂和屈肘姿势，对照体表标记与下方结构，再切换性别、年龄和体型预设。</p></li>
+            <li><h3>读完小课，用闯关检验记忆</h3><p>学习望、闻、问、切与针灸基础知识，再做穴位练习，查看自己的学习进度。</p></li>
+          </ol>
+        </div>
+        <aside id="trial" aria-label="穴位答题体验">
+          <div class="trial-head"><div class="kicker">答题体验</div><div id="counter"></div></div>
+          <div class="trial-body">
+            <div class="q-badge"><span id="code">ST36</span></div>
+            <h3 id="question" tabindex="-1">在足阳明胃经中，ST36 是哪一个穴位？</h3>
+            <div id="choices" role="group" aria-labelledby="question"></div>
+            <p id="result" role="status"></p>
+            <button type="button" id="continue" class="next" hidden><span>下一题</span><svg class="icon"><use href="#arrow"/></svg></button>
+          </div>
+          <p class="source"><a id="trial-source" href="https://www.ntcamsac.ac.cn/upload/std_info/202306192125376309.pdf#page=20" target="_blank" rel="noopener noreferrer">GB/T 12346—2021《经穴名称与定位》第 5.3.36 条</a></p>
+        </aside>
+      </div>
+    </section>
+    <section id="evidence" aria-labelledby="evidence-title">
+      <div class="wrap evidence-wrap">
+        <div>
+          <p class="kicker">标准与研究</p>
+          <h2 id="evidence-title">每个穴名有出处，<br>每项研究有边界。</h2>
+          <p>7 个主题分开讲解中医理论、定位方法和现代研究。学员可以沿着文献链接追溯证据，分辨研究观察与临床结论。</p>
+        </div>
+        <div class="references">
+          <details open>
+            <summary>国家标准 · 如何核对穴名与编号？</summary>
+            <p>十四经的 362 个条目按国标第 5 章编排，含督脉印堂（GV24+，第 5.13.25 条）。双侧同名穴按一条计。三维图谱简化了体表路径，少数特殊部位只提供文字说明。</p>
+            <a href="https://www.ntcamsac.ac.cn/upload/std_info/202306192125376309.pdf#page=14" target="_blank" rel="noopener noreferrer">查看《经穴名称与定位》GB/T 12346—2021</a>
+          </details>
+          <details>
+            <summary>人体研究 · 脑影像能告诉我们什么？</summary>
+            <p>系统综述汇总了针刺时的脑影像研究。真实针刺和模拟针刺都可能伴随多个脑区信号变化。仅凭这些信号，无法预测某位患者的治疗效果。</p>
+            <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0032960" target="_blank" rel="noopener noreferrer">阅读 PLOS ONE 系统综述与荟萃分析</a>
+          </details>
+          <details>
+            <summary>动物研究 · 如何解读足三里实验？</summary>
+            <p>研究人员在小鼠后肢足三里对应区域观察到电针刺激与迷走神经、肾上腺通路的关系。研究对象是小鼠，结果不能直接外推至人体或其他穴位。</p>
+            <a href="https://pubmed.ncbi.nlm.nih.gov/34646018/" target="_blank" rel="noopener noreferrer">查看 Nature 小鼠实验摘要</a>
+          </details>
+          <details id="credits">
+            <summary>解剖参考 · 三层模型如何制作？</summary>
+            <p>体表使用 MakeHuman 的成人网格。肌群与骨骼取自同一成人解剖模型，按关节与外形配准。不同预设不模拟个体的组织差异。体表经穴与骨肌结构叠加仅供教学对照，不能据此推断解剖通路。</p>
+            <p>骨肌网格改编自 <a href="https://github.com/Charleeh/ecorche" target="_blank" rel="noopener noreferrer">Charleeh / Écorché</a>，源自 <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html" target="_blank" rel="noopener noreferrer">BodyParts3D © DBCLS</a> 与 <a href="https://www.z-anatomy.com/" target="_blank" rel="noopener noreferrer">Z-Anatomy by Gauthier Kervyn</a>。DBCLS 为 The Database Center for Life Science。网格经减面、配准与姿势绑定，改编内容按 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> 共享。</p>
+            <a href="https://github.com/Charleeh/ecorche/blob/main/ATTRIBUTION.md" target="_blank" rel="noopener noreferrer">查阅原始数据与改编记录</a>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>经络寻境 · 三维图谱为教学示意，仅供知识学习，不可用于临床定位、诊断或针灸操作。</p>
+      <a class="sub-link" href="#top">返回顶部<svg class="icon"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+  <dialog aria-label="实机截图大图">
+    <button type="button" id="dismiss" aria-label="关闭大图"><svg class="icon"><use href="#close"/></svg></button>
+    <button type="button" id="magnify" aria-pressed="false" aria-label="切换原图大小"><img alt=""></button>
+  </dialog>
+</div>
+
+<article class="paper" aria-label="经络寻境产品单页">
+  <div class="print-top">
+    <div class="signature">
+      <img src="assets/mark.svg" width="43" height="43" alt="">
+      <span>经络寻境<small>MERIDIAN ATLAS</small></span>
+    </div>
+    <p>三维中医学习体验</p>
+  </div>
+  <h1>循经而行，立体识穴。</h1>
+  <p class="lead">可查十二正经与任督二脉共 362 个经穴条目，含印堂。每个条目均标注对应的国家标准条款。</p>
+  <div class="print-shots">
+    <img src="assets/anatomy.png" class="print-desktop" alt="电脑端肌群图层">
+    <img src="assets/mobile.png" class="print-mobile" alt="手机端图谱">
+  </div>
+  <h2>从一条经脉，开始一堂课</h2>
+  <ol>
+    <li><h3>观察经穴</h3><p>分别调节皮肤、肌群和骨骼的透明度。切换展臂与屈肘姿势，对照随姿势联动的解剖图层和体表经穴。</p></li>
+    <li><h3>研读证据</h3><p>从 7 个主题了解传统理论与现代研究。以足三里为例，对照定位标准，讨论小鼠实验的结论能否外推至人体。</p></li>
+    <li><h3>课后练习</h3><p>在手机上学习望、闻、问、切与针灸基础知识，通过穴位闯关回顾不同经脉的名称和编号，查看学习进度。</p></li>
+  </ol>
+  <p class="print-note"><a href="https://www.ntcamsac.ac.cn/upload/std_info/202306192125376309.pdf">GB/T 12346—2021《经穴名称与定位》</a>　·　<a href="https://pubmed.ncbi.nlm.nih.gov/34646018/">小鼠电针研究，Nature 2021，PMID 34646018</a><br>骨肌网格改编自 <a href="https://github.com/Charleeh/ecorche" target="_blank" rel="noopener noreferrer">Charleeh / Écorché</a>，源自 <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html" target="_blank" rel="noopener noreferrer">BodyParts3D © DBCLS</a> 与 <a href="https://www.z-anatomy.com/" target="_blank" rel="noopener noreferrer">Z-Anatomy by Gauthier Kervyn</a>。<br>网格经减面、配准与姿势绑定，按 <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> 共享。<br>三维图谱及解剖参考仅供教学，少数特殊部位只提供文字。不可用于临床定位、诊断或施术。</p>
+</article>
+</body>
+</html>
